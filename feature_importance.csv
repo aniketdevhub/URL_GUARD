@@ -1,0 +1,16 @@
+Feature,Importance
+numeric__NoOfImage,0.05030114089856233
+numeric__NoOfSelfRef,0.04738730546030781
+numeric__HasDescription,0.04472559492591066
+numeric__NoOfExternalRef,0.042773110140065344
+numeric__NoOfJS,0.03455126418750928
+numeric__LineOfCode,0.03400827909481539
+numeric__DomainTitleMatchScore,0.03157992934698275
+numeric__URLSimilarityIndex,0.02948232393292488
+numeric__LargestLineLength,0.029069094673456544
+numeric__HasSubmitButton,0.027920256975533273
+numeric__URLLength,0.026021973500075356
+numeric__DegitRatioInURL,0.024235257236623172
+numeric__LetterRatioInURL,0.023742806407037916
+numeric__TLDLegitimateProb,0.023261152939312007
+numeric__HasCopyrightInfo,0.023003966255010524
